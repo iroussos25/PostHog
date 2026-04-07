@@ -1,0 +1,22 @@
+{
+  "name": "posthog-fhir-bridge",
+  "version": "1.0.0",
+  "description": "Bridge HL7 FHIR clinical events to PostHog product analytics",
+  "main": "dist/fhir-bridge.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/fhir-bridge.js",
+    "bridge": "tsc && node dist/fhir-bridge.js",
+    "dry-run": "tsc && node dist/fhir-bridge.js --dry-run"
+  },
+  "keywords": ["posthog", "fhir", "hl7", "healthcare", "analytics", "clinical"],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "posthog-node": "^4.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
