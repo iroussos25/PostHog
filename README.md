@@ -54,6 +54,17 @@ npm run bridge
 
 ## Example output
 
+
+**Terminal - events sent to PostHog:**
+<img width="1920" height="1080" alt="FHIR bridge" src="https://github.com/user-attachments/assets/6e4ad6a9-69ce-4569-884c-86a6e2315189" />
+
+**Events landing in PostHog dashboard:**
+<img width="1920" height="1080" alt="fhir bridge1" src="https://github.com/user-attachments/assets/7775a29d-4759-4949-8c36-2432f6f48d20" />
+
+
+**Expanded event properties (LOINC-coded clinical data):**
+<img width="1920" height="1080" alt="fhir bridge values" src="https://github.com/user-attachments/assets/0d2dcaa0-589b-4093-b70b-cffde5dd0194" />
+
 ```
 ╔══════════════════════════════════════════╗
 ║   PostHog FHIR Event Bridge              ║
